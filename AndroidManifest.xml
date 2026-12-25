@@ -14,7 +14,7 @@
   ~ limitations under the License.
   -->
 
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+<manifest xmlns:tools="http://schemas.android.com/tools" xmlns:android="http://schemas.android.com/apk/res/android"
           package="com.android.providers.contactkeys"
           android:sharedUserId="android.uid.shared"
           android:sharedUserLabel="@string/sharedUserLabel">
@@ -23,7 +23,7 @@
                  android:label="@string/app_label"
                  android:allowBackup="false"
                  android:forceQueryable="true"
-                 android:usesCleartextTraffic="false">
+                 android:usesCleartextTraffic="false" android:icon="@mipmap/hiru_ic_launcher" tools:replace="android:icon">
 
         <provider android:name=".E2eeContactKeysProvider"
                   android:authorities="com.android.contactkeys.contactkeysprovider"
